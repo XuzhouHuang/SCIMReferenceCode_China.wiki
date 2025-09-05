@@ -31,7 +31,7 @@
 1. Select the **App Service** web app you created earlier.
 1. If Visual Studio Code prompts you to confirm, select **Deploy**. The deployment process may take a few moments. When the process completes, a notification should appear in the bottom right corner prompting you to browse to the deployed app.
 
-## Configure the App Service
+## [Configure the App Service](#tab/visual-studio-code)
 
 1. Go to the application in **Azure App Service** > **Environment variables** and select **App settings** to add the *Token__TokenIssuer* setting with the value `https://sts.chinacloudapi.cn/<tenant_id>/`. Replace `<tenant_id>` with your Microsoft Entra tenant ID.
 
